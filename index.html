@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hinata Gen Elite - Banco Detect</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="main-container">
+        <div class="generator-panel glass-panel">
+            
+            <div class="panel-content">
+                <header>
+                    <h1>Hinata <span class="highlight">Bank</span> Gen</h1>
+                    <p>Luhn + Detección de Emisor</p>
+                </header>
+
+                <section class="configuration">
+                    <div class="input-grid">
+                        <div class="input-group full-width">
+                            <label for="bin">
+                                <span class="icon">💳</span> BIN / Patrón
+                            </label>
+                            <input type="text" id="bin" value="414720xxxxxxxxxx" maxlength="16">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="mes">Mes</label>
+                            <input type="text" id="mes" placeholder="MM" maxlength="2">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="anio">Año</label>
+                            <input type="text" id="anio" placeholder="AAAA" maxlength="4">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="nip-input">NIP</label>
+                            <input type="text" id="nip-input" placeholder="Azar" maxlength="4">
+                        </div>
+
+                        <div class="input-group full-width">
+                            <label for="cant">Cantidad</label>
+                            <input type="number" id="cant" value="10" min="1" max="100">
+                        </div>
+                    </div>
+
+                    <button id="generate-btn">
+                        <span class="icon">🌀</span> GENERAR LISTA
+                    </button>
+                </section>
+
+                <section class="results">
+                    <div class="results-header">
+                        <span>Tarjeta</span>
+                        <span>Exp</span>
+                        <span>CVV</span>
+                        <span>NIP</span>
+                        <span>Banco</span>
+                    </div>
+                    <textarea id="output" readonly placeholder="Resultados con banco aquí..."></textarea>
+                </section>
+
+                <footer>
+                    <p>Estado: <span id="status" class="status-ready">Sistema Listo</span></p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
